@@ -1,241 +1,223 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "set": "FRA",
  "setName": "Reality Fracture",
  "decks": [
   {
-   "id": "1d41fa08",
-   "name": "FRA BG 7-2",
+   "id": "2a940fb7",
+   "name": "FRA BG 7-1",
    "colors": "BG",
-   "record": "7-2",
-   "file": "decks/FRA/1d41fa08.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/1/7/17fb6538-493c-41aa-ad13-3e63d3ad3317.jpg?1789729624",
-   "card": "Extrapolate the Impossible"
-  },
-  {
-   "id": "3aa1a286",
-   "name": "FRA BG 7-2",
-   "colors": "BG",
-   "record": "7-2",
-   "file": "decks/FRA/3aa1a286.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/9/0/90ca5812-ceb5-46bd-b049-aed7ff10e6af.jpg?1788329370",
-   "card": "Garruk, Curse Breaker"
-  },
-  {
-   "id": "01ef4204",
-   "name": "FRA BG 7-2",
-   "colors": "BG",
-   "record": "7-2",
-   "file": "decks/FRA/01ef4204.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/e/c/ec454979-3839-4be3-a34a-9d25482948ba.jpg?1789470810",
-   "card": "Darklight Phoenix"
-  },
-  {
-   "id": "f878db08",
-   "name": "FRA BR 7-2",
-   "colors": "BR",
-   "record": "7-2",
-   "file": "decks/FRA/f878db08.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/8/f/8f827e50-0a08-4bc8-98b1-b26c9af15ef2.jpg?1789470818",
-   "card": "Curse-Marred Demon"
-  },
-  {
-   "id": "04f665c1",
-   "name": "FRA BR 7-2",
-   "colors": "BR",
-   "record": "7-2",
-   "file": "decks/FRA/04f665c1.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/c/4/c4554f5b-791b-48f6-bf54-ad28699e1beb.jpg?1788952080",
-   "card": "Overwrite the Multiverse"
-  },
-  {
-   "id": "ea01fc81",
-   "name": "FRA BR 7-2",
-   "colors": "BR",
-   "record": "7-2",
-   "file": "decks/FRA/ea01fc81.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/2/b/2b0ebea0-86de-4da4-9fe8-dacc1e75c161.jpg?1789470850",
-   "card": "Pyre Rhymer // Molten Tide"
-  },
-  {
-   "id": "3440cb95",
-   "name": "FRA RG 7-2",
-   "colors": "RG",
-   "record": "7-2",
-   "file": "decks/FRA/3440cb95.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/1/1/112f8478-bd89-4a14-9721-8ab750613129.jpg?1789470842",
-   "card": "Draconic Visitor"
-  },
-  {
-   "id": "fd12e379",
-   "name": "FRA RG 7-1",
-   "colors": "RG",
    "record": "7-1",
-   "file": "decks/FRA/fd12e379.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/3/d/3db2da7a-8088-4117-916b-f9c905d1b45b.jpg?1789127646",
-   "card": "Hungering Puppetbeast"
-  },
-  {
-   "id": "e771c0b8",
-   "name": "FRA RG 7-1",
-   "colors": "RG",
-   "record": "7-1",
-   "file": "decks/FRA/e771c0b8.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/f/1/f17d2792-b075-4c47-ad38-e7a7eaee5f8c.jpg?1788878199",
-   "card": "Aerid Konstrari"
-  },
-  {
-   "id": "341872a1",
-   "name": "FRA UB 7-2",
-   "colors": "UB",
-   "record": "7-2",
-   "file": "decks/FRA/341872a1.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/0/0/00af4e87-5576-4a43-9422-4c35b2b66775.jpg?1789127229",
-   "card": "Ruric Thar, Biomagus"
-  },
-  {
-   "id": "55654353",
-   "name": "FRA UB 7-1",
-   "colors": "UB",
-   "record": "7-1",
-   "file": "decks/FRA/55654353.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/d/7/d71d250f-c0e0-44b2-877c-76f3bcab4f34.jpg?1789385887",
-   "card": "The Echoverse Fulcrum"
-  },
-  {
-   "id": "9e237c69",
-   "name": "FRA UB 7-1",
-   "colors": "UB",
-   "record": "7-1",
-   "file": "decks/FRA/9e237c69.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/7/4/74087795-0b38-4fd2-9841-147583baca41.jpg?1790075861",
-   "card": "Jace, Reality Sculptor"
-  },
-  {
-   "id": "e10db52a",
-   "name": "FRA UG 7-2",
-   "colors": "UG",
-   "record": "7-2",
-   "file": "decks/FRA/e10db52a.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/5/9/5905995b-7a20-4602-a7cc-90aa5089a082.jpg?1788878208",
-   "card": "Avatar of Burgeoning Echoes"
-  },
-  {
-   "id": "87481e09",
-   "name": "FRA UG 7-1",
-   "colors": "UG",
-   "record": "7-1",
-   "file": "decks/FRA/87481e09.txt",
+   "file": "decks/FRA/2a940fb7.txt",
    "art": "https://cards.scryfall.io/art_crop/front/7/c/7c725702-8696-4e5a-8318-62f5e2616d52.jpg?1789470857",
    "card": "Simulacrum Shaper"
   },
   {
-   "id": "278b13cc",
+   "id": "d2dea350",
+   "name": "FRA BG 7-2",
+   "colors": "BG",
+   "record": "7-2",
+   "file": "decks/FRA/d2dea350.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/5/c/5c28b012-5efb-488f-a1c1-09e2dddfd6ee.jpg?1789127776",
+   "card": "Vraska, the Cutting Glare"
+  },
+  {
+   "id": "3925c98e",
+   "name": "FRA BG 7-2",
+   "colors": "BG",
+   "record": "7-2",
+   "file": "decks/FRA/3925c98e.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/c/f/cf7c1534-af41-4991-b3c3-f0a34ae330b5.jpg?1789385991",
+   "card": "Hapatra, the Desert Fang"
+  },
+  {
+   "id": "2d7e0dbb",
+   "name": "FRA BR 7-2",
+   "colors": "BR",
+   "record": "7-2",
+   "file": "decks/FRA/2d7e0dbb.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/2/1/2185c08f-bb4d-49d5-8b6c-c629a48bb61c.jpg?1789556729",
+   "card": "Sanctum Lurker"
+  },
+  {
+   "id": "14f0c4d3",
+   "name": "FRA BR 7-1",
+   "colors": "BR",
+   "record": "7-1",
+   "file": "decks/FRA/14f0c4d3.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/e/8/e8c1ce21-b77d-40bf-9ed1-478604e71f5f.jpg?1789014416",
+   "card": "Jiang Yanggu, Alone"
+  },
+  {
+   "id": "2fe9887c",
+   "name": "FRA BR 7-2",
+   "colors": "BR",
+   "record": "7-2",
+   "file": "decks/FRA/2fe9887c.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/1/1/112f8478-bd89-4a14-9721-8ab750613129.jpg?1789470842",
+   "card": "Draconic Visitor"
+  },
+  {
+   "id": "78e291cd",
+   "name": "FRA RG 7-1",
+   "colors": "RG",
+   "record": "7-1",
+   "file": "decks/FRA/78e291cd.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/f/1/f17d2792-b075-4c47-ad38-e7a7eaee5f8c.jpg?1788878199",
+   "card": "Aerid Konstrari"
+  },
+  {
+   "id": "2b30df90",
+   "name": "FRA RG 7-0",
+   "colors": "RG",
+   "record": "7-0",
+   "file": "decks/FRA/2b30df90.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/9/0/90ca5812-ceb5-46bd-b049-aed7ff10e6af.jpg?1788329370",
+   "card": "Garruk, Curse Breaker"
+  },
+  {
+   "id": "c6bfe4cf",
+   "name": "FRA RG 7-1",
+   "colors": "RG",
+   "record": "7-1",
+   "file": "decks/FRA/c6bfe4cf.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/8/f/8f827e50-0a08-4bc8-98b1-b26c9af15ef2.jpg?1789470818",
+   "card": "Curse-Marred Demon"
+  },
+  {
+   "id": "7d77f8af",
+   "name": "FRA UB 7-2",
+   "colors": "UB",
+   "record": "7-2",
+   "file": "decks/FRA/7d77f8af.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/e/3/e3afedb1-bf9d-4e31-9700-433514cc29b1.jpg?1789470807",
+   "card": "Variable Chaser // Arc of Fortune"
+  },
+  {
+   "id": "a7e34805",
+   "name": "FRA UB 7-2",
+   "colors": "UB",
+   "record": "7-2",
+   "file": "decks/FRA/a7e34805.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/a/7/a7ad622a-42ff-48fa-ae95-12e0a5bd9387.jpg?1788878220",
+   "card": "Uldaros Theorix"
+  },
+  {
+   "id": "50e38315",
+   "name": "FRA UB 7-2",
+   "colors": "UB",
+   "record": "7-2",
+   "file": "decks/FRA/50e38315.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/0/0/00af4e87-5576-4a43-9422-4c35b2b66775.jpg?1789127229",
+   "card": "Ruric Thar, Biomagus"
+  },
+  {
+   "id": "05514433",
    "name": "FRA UG 7-2",
    "colors": "UG",
    "record": "7-2",
-   "file": "decks/FRA/278b13cc.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/0/8/08ffbd51-2bd3-4262-8809-09576ce2b6f5.jpg?1789385594",
-   "card": "Sphinx of False Conclusions"
+   "file": "decks/FRA/05514433.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/5/9/5905995b-7a20-4602-a7cc-90aa5089a082.jpg?1788878208",
+   "card": "Avatar of Burgeoning Echoes"
   },
   {
-   "id": "745e2ff0",
+   "id": "62c32d13",
+   "name": "FRA UG 7-1",
+   "colors": "UG",
+   "record": "7-1",
+   "file": "decks/FRA/62c32d13.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/0/f/0f7d3839-0bc3-402b-b9ea-c903f82d39da.jpg?1783907098",
+   "card": "Sublime Epiphany"
+  },
+  {
+   "id": "d587b429",
+   "name": "FRA UG 7-1",
+   "colors": "UG",
+   "record": "7-1",
+   "file": "decks/FRA/d587b429.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/9/4/94c290ce-252c-42b3-bcb0-c1ef621df566.jpg?1789470861",
+   "card": "Mind Meanderer"
+  },
+  {
+   "id": "472425c9",
    "name": "FRA UR 7-2",
    "colors": "UR",
    "record": "7-2",
-   "file": "decks/FRA/745e2ff0.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/7/1/710302ca-c4be-4069-8ce1-f531414c74e9.jpg?1788878151",
-   "card": "Theorist's Proxy"
+   "file": "decks/FRA/472425c9.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/7/4/74087795-0b38-4fd2-9841-147583baca41.jpg?1790075861",
+   "card": "Jace, Reality Sculptor"
   },
   {
-   "id": "650ca70b",
-   "name": "FRA UR 7-2",
-   "colors": "UR",
-   "record": "7-2",
-   "file": "decks/FRA/650ca70b.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/a/5/a5183681-447b-4023-91f7-00e9338f4417.jpg?1789128032",
-   "card": "Lyra, Tolarian Archangel"
-  },
-  {
-   "id": "3675af09",
+   "id": "330864b7",
    "name": "FRA UR 7-1",
    "colors": "UR",
    "record": "7-1",
-   "file": "decks/FRA/3675af09.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/2/8/282588b9-3656-453b-aa25-2419e078ddc1.jpg?1788878150",
-   "card": "Jace's Machinations"
+   "file": "decks/FRA/330864b7.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/3/c/3ccf8f64-19bd-4fdf-b70a-30a042bacf2f.jpg?1789127528",
+   "card": "Face Yourself"
   },
   {
-   "id": "ec81b88c",
+   "id": "2cced5b2",
+   "name": "FRA UR 7-1",
+   "colors": "UR",
+   "record": "7-1",
+   "file": "decks/FRA/2cced5b2.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/5/1/51d86875-420d-4e82-b69c-4feeb99c9428.jpg?1789470781",
+   "card": "Seasoned Cryomancer"
+  },
+  {
+   "id": "23e1cf26",
    "name": "FRA WB 7-2",
    "colors": "WB",
    "record": "7-2",
-   "file": "decks/FRA/ec81b88c.txt",
+   "file": "decks/FRA/23e1cf26.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/8/6/86a3866e-68a8-402c-baf0-1908e98e3995.jpg?1789127693",
+   "card": "Lyra, Archangel of Dawn"
+  },
+  {
+   "id": "ad41272b",
+   "name": "FRA WB 7-0",
+   "colors": "WB",
+   "record": "7-0",
+   "file": "decks/FRA/ad41272b.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/c/4/c4554f5b-791b-48f6-bf54-ad28699e1beb.jpg?1788952080",
+   "card": "Overwrite the Multiverse"
+  },
+  {
+   "id": "617159f4",
+   "name": "FRA WB 7-2",
+   "colors": "WB",
+   "record": "7-2",
+   "file": "decks/FRA/617159f4.txt",
    "art": "https://cards.scryfall.io/art_crop/front/4/8/483fcc58-cc6e-4452-a696-7b38e117c837.jpg?1788329184",
    "card": "Enlightened Confidant"
   },
   {
-   "id": "48e64fa7",
-   "name": "FRA WB 7-2",
-   "colors": "WB",
-   "record": "7-2",
-   "file": "decks/FRA/48e64fa7.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/a/8/a803dbe7-153a-4e92-ad4d-c2babebe003d.jpg?1790558815",
-   "card": "Vindictive Triumph"
-  },
-  {
-   "id": "1c290cfa",
-   "name": "FRA WB 7-1",
-   "colors": "WB",
-   "record": "7-1",
-   "file": "decks/FRA/1c290cfa.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/d/4/d48bfb8a-d135-45f3-be99-4694b4b9ab93.jpg?1788329269",
-   "card": "Garruk, Veiled Butcher"
-  },
-  {
-   "id": "39b44db2",
-   "name": "FRA WG 7-0",
+   "id": "230d780c",
+   "name": "FRA WG 7-2",
    "colors": "WG",
-   "record": "7-0",
-   "file": "decks/FRA/39b44db2.txt",
+   "record": "7-2",
+   "file": "decks/FRA/230d780c.txt",
    "art": "https://cards.scryfall.io/art_crop/front/2/d/2d6ff182-a853-4898-895b-072c89324ca7.jpg?1788878236",
    "card": "Kwia Vigorbloom"
   },
   {
-   "id": "0307cd10",
+   "id": "55dd23c5",
    "name": "FRA WG 7-1",
    "colors": "WG",
    "record": "7-1",
-   "file": "decks/FRA/0307cd10.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/a/5/a53eb840-039d-4c45-b701-d58cb26b1a6c.jpg?1789644816",
-   "card": "Guiding Hydra"
+   "file": "decks/FRA/55dd23c5.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/3/5/35000e93-85d3-44f8-976a-5918ee4c71e0.jpg?1788878108",
+   "card": "Repurposed Enforcer"
   },
   {
-   "id": "11cae918",
-   "name": "FRA WG 7-2",
+   "id": "7ac2a931",
+   "name": "FRA WG 7-0",
    "colors": "WG",
-   "record": "7-2",
-   "file": "decks/FRA/11cae918.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/7/9/79dd5c54-5ea5-47b5-8f9b-50ed57a5ea45.jpg?1789385967",
-   "card": "Carnivorous Cultivator // Enroot"
-  },
-  {
-   "id": "76e03851",
-   "name": "FRA WR 7-1",
-   "colors": "WR",
-   "record": "7-1",
-   "file": "decks/FRA/76e03851.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/0/5/05102c46-96f8-44a0-a1e6-e388fa5e0841.jpg?1789557046",
-   "card": "Traxos, Scourge Eternal"
-  },
-  {
-   "id": "fa05c945",
-   "name": "FRA WR 7-1",
-   "colors": "WR",
-   "record": "7-1",
-   "file": "decks/FRA/fa05c945.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/8/6/86a3866e-68a8-402c-baf0-1908e98e3995.jpg?1789127693",
-   "card": "Lyra, Archangel of Dawn"
+   "record": "7-0",
+   "file": "decks/FRA/7ac2a931.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/1/e/1ef12dcf-df50-4da6-8c4c-e2937ba9698e.jpg?1789127651",
+   "card": "Solarium Sentry"
   },
   {
    "id": "a5b258e9",
@@ -247,31 +229,49 @@
    "card": "Chandra, Torch of Defiance"
   },
   {
-   "id": "5e0369e1",
-   "name": "FRA WU 7-0",
-   "colors": "WU",
-   "record": "7-0",
-   "file": "decks/FRA/5e0369e1.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/0/f/0f7d3839-0bc3-402b-b9ea-c903f82d39da.jpg?1783907098",
-   "card": "Sublime Epiphany"
+   "id": "97d4b52b",
+   "name": "FRA WR 7-2",
+   "colors": "WR",
+   "record": "7-2",
+   "file": "decks/FRA/97d4b52b.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/0/8/08657053-86f9-4c52-abf0-d9cdd443ae3b.jpg?1789127995",
+   "card": "Kiora of Fire and Ashes"
   },
   {
-   "id": "5f29e993",
-   "name": "FRA WU 7-1",
+   "id": "761432b6",
+   "name": "FRA WR 7-2",
+   "colors": "WR",
+   "record": "7-2",
+   "file": "decks/FRA/761432b6.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/2/b/2b0ebea0-86de-4da4-9fe8-dacc1e75c161.jpg?1789470850",
+   "card": "Pyre Rhymer // Molten Tide"
+  },
+  {
+   "id": "796e1c79",
+   "name": "FRA WU 7-2",
    "colors": "WU",
-   "record": "7-1",
-   "file": "decks/FRA/5f29e993.txt",
+   "record": "7-2",
+   "file": "decks/FRA/796e1c79.txt",
    "art": "https://cards.scryfall.io/art_crop/front/c/f/cf0eec8c-0475-4050-8144-481a9bb13a0f.jpg?1789127661",
    "card": "Proctor of Potential"
   },
   {
-   "id": "3c83361a",
+   "id": "29b8ae69",
+   "name": "FRA WU 7-2",
+   "colors": "WU",
+   "record": "7-2",
+   "file": "decks/FRA/29b8ae69.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/6/f/6f9f814b-8249-4e48-a05e-4c84060fe6fb.jpg?1789470776",
+   "card": "Kindred Judgment"
+  },
+  {
+   "id": "1bd8bcdc",
    "name": "FRA WU 7-1",
    "colors": "WU",
    "record": "7-1",
-   "file": "decks/FRA/3c83361a.txt",
-   "art": "https://cards.scryfall.io/art_crop/front/0/7/07572be0-6610-493c-a21e-14b78e9805c9.jpg?1789645608",
-   "card": "Saheeli, Consul of Oversight"
+   "file": "decks/FRA/1bd8bcdc.txt",
+   "art": "https://cards.scryfall.io/art_crop/front/0/8/08ffbd51-2bd3-4262-8809-09576ce2b6f5.jpg?1789385594",
+   "card": "Sphinx of False Conclusions"
   }
  ]
 }
